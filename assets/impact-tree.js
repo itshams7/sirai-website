@@ -9,8 +9,8 @@ fr:{kicker:'SIRAI / NOTRE IMPACT',title:'Grandir ensemble. <em>Créer un impact 
 de:{kicker:'SIRAI / UNSERE WIRKUNG',title:'Gemeinsam wachsen. <em>Wirkung entfalten.</em>',lead:'Jede Person, die uns mitteilt, dass ein SIRAI-Tool hilfreich war, lässt diesen Baum wachsen.',countLabel:'PERSONEN MIT GEMELDETEM NUTZEN',countNote:'Sechzehn Personen haben von den SIRAI-Tools profitiert.',treeCaption:'Sechzehn Menschen haben diesem Baum geholfen, Wurzeln zu schlagen.',key:'Ein leuchtendes Blatt = eine gemeldete positive Erfahrung',aria:'Ein Baum mit sechzehn leuchtenden Blättern für Menschen, die von SIRAI-Tools berichtet haben.'}
 };
 const extraLeaves=[
-'M118 246 C98 231 100 210 123 208 C139 225 136 242 118 246Z',
-'M318 160 C300 141 308 122 331 125 C344 146 336 161 318 160Z',
+'M96 282 C76 264 82 246 105 248 C120 268 114 282 96 282Z',
+'M414 278 C393 260 399 242 422 244 C437 264 431 278 414 278Z',
 'M195 178 C178 162 182 144 203 143 C216 162 210 177 195 178Z',
 'M370 250 C354 233 360 216 381 218 C393 237 386 251 370 250Z',
 'M174 302 C151 291 151 270 175 264 C194 281 191 297 174 302Z',
